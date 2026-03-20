@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Morara Home Furniture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Flash Sale Top Banner -->
+  <div class="flash-banner">
+    <span>&#9889; <strong>FLASH SALE</strong> &nbsp;|&nbsp; Up to 50% OFF</span>
+    <span class="countdown">
+      <span class="countdown-box" id="hours">02</span> :
+      <span class="countdown-box" id="minutes">45</span> :
+      <span class="countdown-box" id="seconds">00</span>
+    </span>
+    <span>&nbsp;|&nbsp; <a href="shop.html" class="flash-link">Shop Now</a></span>
+  </div>
+
+  <!-- Info Bar -->
+  <div class="info-bar">
+    <span>&#9742; +254 700 000 000</span>
+    <span>Free delivery on orders over KSh 50,000</span>
+    <span>Mon - Sat: 8AM - 6PM</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">M</span>
+        <span class="logo-text">Morara Home<br><span class="logo-sub">FURNITURE</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="#" class="nav-login">Log In</a>
+        <a href="#" class="nav-signup">Sign Up</a>
+        <a href="#" class="cart-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        </a>
+      </div>
+      <button class="mobile-toggle" id="mobileToggle">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=1600&q=80');">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-subtitle">WELCOME TO</p>
+      <h1 class="hero-title">Morara Home<br><span class="text-red">Furniture</span></h1>
+      <p class="hero-desc">Transform your living spaces with our premium quality furniture.<br>Comfort, style, and durability — all under one roof.</p>
+      <div class="hero-btns">
+        <a href="shop.html" class="btn-primary">Shop Now &rarr;</a>
+        <a href="about.html" class="btn-outline">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Features Bar -->
+  <section class="features-bar">
+    <div class="feature">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+      <div><strong>Free Delivery</strong><br><span>Orders over KSh 50,000</span></div>
+    </div>
+    <div class="feature">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+      <div><strong>Quality Guarantee</strong><br><span>Premium materials</span></div>
+    </div>
+    <div class="feature">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <div><strong>24/7 Support</strong><br><span>Always here to help</span></div>
+    </div>
+    <div class="feature">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+      <div><strong>Fast Assembly</strong><br><span>Professional setup</span></div>
+    </div>
+  </section>
+
+  <!-- Flash Sales Section -->
+  <section class="section flash-sales">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-badge">&#9889; ENDING SOON</p>
+          <h2 class="section-title">Flash <span class="text-red">Sales</span></h2>
+          <p class="section-desc">Hurry up! Grab these premium pieces at huge discounts before the timer runs out.</p>
+        </div>
+        <a href="shop.html" class="view-all">View All &rarr;</a>
+      </div>
+      <div class="product-grid four-col">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400&q=80" alt="Modern Coffee Table">
+            <span class="badge-discount">-50% OFF</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">LIVING ROOM</span>
+            <h3 class="product-name">Modern Coffee Table</h3>
+            <div class="product-rating">&#9733; 4.5 (89)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 174.99</span>
+              <span class="price-old">KSh 349.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&q=80" alt="Dining Table Set">
+            <span class="badge-discount">-40% OFF</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">DINING ROOM</span>
+            <h3 class="product-name">Dining Table Set (6 Seater)</h3>
+            <div class="product-rating">&#9733; 4.6 (78)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 899.99</span>
+              <span class="price-old">KSh 1,499.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=400&q=80" alt="Executive Desk">
+            <span class="badge-discount">-50% OFF</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">OFFICE</span>
+            <h3 class="product-name">Executive Desk</h3>
+            <div class="product-rating">&#9733; 4.6 (112)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 399.99</span>
+              <span class="price-old">KSh 709.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=400&q=80" alt="Accent Armchair">
+            <span class="badge-discount">-40% OFF</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">LIVING ROOM</span>
+            <h3 class="product-name">Accent Armchair</h3>
+            <div class="product-rating">&#9733; 4.5 (88)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 299.99</span>
+              <span class="price-old">KSh 499.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Monthly Special Banner -->
+  <section class="monthly-special">
+    <div class="container">
+      <div class="monthly-banner">
+        <div class="monthly-text">
+          <p class="monthly-label">MARCH 2026 SPECIAL</p>
+          <h2 class="monthly-title">Up to 25% OFF</h2>
+          <p class="monthly-desc">Enjoy massive discounts on selected premium furniture this month. Refresh your home without breaking the bank.</p>
+          <a href="shop.html" class="btn-white">View All Offers</a>
+        </div>
+        <div class="monthly-img">
+          <span class="sale-tag">SALE</span>
+          <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=500&q=80" alt="Monthly Sale Furniture">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Monthly Products Grid -->
+  <section class="section monthly-products">
+    <div class="container">
+      <div class="product-grid three-col">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80" alt="Luxe Velvet Sofa">
+            <span class="badge-discount">-25% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">LIVING ROOM</span>
+            <h3 class="product-name">Luxe Velvet Sofa</h3>
+            <div class="product-rating">&#9733; 4.8 (124)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 899.99</span>
+              <span class="price-old">KSh 1,199.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400&q=80" alt="King Size Bed Frame">
+            <span class="badge-discount">-19% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">BEDROOM</span>
+            <h3 class="product-name">King Size Bed Frame</h3>
+            <div class="product-rating">&#9733; 4.9 (203)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 1,299.99</span>
+              <span class="price-old">KSh 1,599.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=400&q=80" alt="Ergonomic Office Chair">
+            <span class="badge-discount">-21% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">OFFICE</span>
+            <h3 class="product-name">Ergonomic Office Chair</h3>
+            <div class="product-rating">&#9733; 4.7 (156)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 549.99</span>
+              <span class="price-old">KSh 699.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1532372576444-dda954194ad0?w=400&q=80" alt="Bedside Nightstand">
+            <span class="badge-discount">-20% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">BEDROOM</span>
+            <h3 class="product-name">Bedside Nightstand</h3>
+            <div class="product-rating">&#9733; 4.3 (65)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 199.99</span>
+              <span class="price-old">KSh 249.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=400&q=80" alt="Outdoor Patio Set">
+            <span class="badge-discount">-22% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">OUTDOOR</span>
+            <h3 class="product-name">Outdoor Patio Set</h3>
+            <div class="product-rating">&#9733; 4.4 (91)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 1,799.99</span>
+              <span class="price-old">KSh 2,299.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=400&q=80" alt="Garden Swing Chair">
+            <span class="badge-discount">-24% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">OUTDOOR</span>
+            <h3 class="product-name">Garden Swing Chair</h3>
+            <div class="product-rating">&#9733; 4.2 (73)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 649.99</span>
+              <span class="price-old">KSh 849.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section featured-products">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-badge-alt">OUR COLLECTION</p>
+          <h2 class="section-title">Featured Products</h2>
+        </div>
+        <a href="shop.html" class="view-all">View All &rarr;</a>
+      </div>
+      <div class="product-grid four-col">
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=400&q=80" alt="Luxe Velvet Sofa">
+            <span class="badge-discount">-25% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">LIVING ROOM</span>
+            <h3 class="product-name">Luxe Velvet Sofa</h3>
+            <div class="product-rating">&#9733; 4.8 (124)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 899.99</span>
+              <span class="price-old">KSh 1,199.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=400&q=80" alt="Modern Coffee Table">
+            <span class="badge-discount">-50% OFF</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">LIVING ROOM</span>
+            <h3 class="product-name">Modern Coffee Table</h3>
+            <div class="product-rating">&#9733; 4.5 (89)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 174.99</span>
+              <span class="price-old">KSh 349.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=400&q=80" alt="King Size Bed Frame">
+            <span class="badge-discount">-19% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">BEDROOM</span>
+            <h3 class="product-name">King Size Bed Frame</h3>
+            <div class="product-rating">&#9733; 4.9 (203)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 1,299.99</span>
+              <span class="price-old">KSh 1,599.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-img">
+            <img src="https://images.unsplash.com/photo-1580480055273-228ff5388ef8?w=400&q=80" alt="Ergonomic Office Chair">
+            <span class="badge-discount">-21% OFF</span>
+            <span class="badge-monthly">MONTHLY OFFER</span>
+          </div>
+          <div class="product-info">
+            <span class="product-cat text-red">OFFICE</span>
+            <h3 class="product-name">Ergonomic Office Chair</h3>
+            <div class="product-rating">&#9733; 4.7 (156)</div>
+            <div class="product-price">
+              <span class="price-current">KSh 549.99</span>
+              <span class="price-old">KSh 699.99</span>
+            </div>
+            <button class="add-cart-btn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Shop by Category -->
+  <section class="section shop-by-category">
+    <div class="container">
+      <p class="section-badge-alt text-center">BROWSE</p>
+      <h2 class="section-title text-center">Shop by Category</h2>
+      <div class="category-grid">
+        <a href="shop.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400&q=80" alt="Living Room">
+          <div class="category-overlay">
+            <h3>Living Room</h3>
+          </div>
+        </a>
+        <a href="shop.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?w=400&q=80" alt="Bedroom">
+          <div class="category-overlay">
+            <h3>Bedroom</h3>
+          </div>
+        </a>
+        <a href="shop.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=400&q=80" alt="Dining Room">
+          <div class="category-overlay">
+            <h3>Dining Room</h3>
+          </div>
+        </a>
+        <a href="shop.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=400&q=80" alt="Office">
+          <div class="category-overlay">
+            <h3>Office</h3>
+          </div>
+        </a>
+        <a href="shop.html" class="category-card">
+          <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=400&q=80" alt="Outdoor">
+          <div class="category-overlay">
+            <h3>Outdoor</h3>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Exclusive Offers -->
+  <section class="section exclusive-offers">
+    <div class="container">
+      <div class="exclusive-badge">&#10024; EXCLUSIVE COLLECTION</div>
+      <h2 class="section-title text-center">Get Exclusive <span class="text-red">Offers</span></h2>
+      <p class="section-desc text-center">Hand-picked premium furniture at unbeatable prices. Limited stock — grab yours before they're gone.</p>
+      <div class="exclusive-carousel" id="exclusiveCarousel">
+        <div class="exclusive-card">
+          <div class="exclusive-img">
+            <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?w=500&q=80" alt="Garden Swing Chair">
+            <span class="badge-discount">-24% OFF</span>
+          </div>
+          <div class="exclusive-info">
+            <span class="product-cat">OUTDOOR</span>
+            <h3 class="product-name">Garden Swing Chair</h3>
+            <p class="exclusive-desc">Relaxing garden swing chair with canopy and cushioned seating. Perfect for enjoying lazy afternoons in your garden.</p>
+            <div class="product-price">
+              <span class="price-current">KSh 649.99</span>
+              <span class="price-old">KSh 849.99</span>
+            </div>
+            <a href="shop.html" class="btn-primary">View Deal &rarr;</a>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-dots" id="carouselDots"></div>
+    </div>
+  </section>
+
+  <!-- Scrolling Products -->
+  <section class="section scrolling-products">
+    <div class="scroll-track" id="scrollTrack">
+      <div class="scroll-product">
+        <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=200&q=80" alt="Luxe Velvet Sofa">
+        <span class="badge-discount-sm">-25%</span>
+        <p>Luxe Velvet Sofa</p>
+        <span class="price-current">KSh 899.99</span> <span class="price-old">KSh 1,199.99</span>
+      </div>
+      <div class="scroll-product">
+        <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=200&q=80" alt="Dining Table Set">
+        <span class="badge-discount-sm">-40%</span>
+        <p>Dining Table Set (6 Seater)</p>
+        <span class="price-current">KSh 899.99</span> <span class="price-old">KSh 1,499.99</span>
+      </div>
+      <div class="scroll-product">
+        <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=200&q=80" alt="Outdoor Patio Set">
+        <span class="badge-discount-sm">-22%</span>
+        <p>Outdoor Patio Set</p>
+        <span class="price-current">KSh 1,799.99</span> <span class="price-old">KSh 2,299.99</span>
+      </div>
+      <div class="scroll-product">
+        <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=200&q=80" alt="Executive Desk">
+        <span class="badge-discount-sm">-50%</span>
+        <p>Executive Desk</p>
+        <span class="price-current">KSh 399.99</span> <span class="price-old">KSh 709.99</span>
+      </div>
+      <div class="scroll-product">
+        <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=200&q=80" alt="Accent Armchair">
+        <span class="badge-discount-sm">-40%</span>
+        <p>Accent Armchair</p>
+        <span class="price-current">KSh 299.99</span> <span class="price-old">KSh 499.99</span>
+      </div>
+      <div class="scroll-product">
+        <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=200&q=80" alt="Modern Coffee Table">
+        <span class="badge-discount-sm">-50%</span>
+        <p>Modern Coffee Table</p>
+        <span class="price-current">KSh 174.99</span> <span class="price-old">KSh 349.99</span>
+      </div>
+      <div class="scroll-product">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=200&q=80" alt="King Size Bed Frame">
+        <span class="badge-discount-sm">-19%</span>
+        <p>King Size Bed Frame</p>
+        <span class="price-current">KSh 1,299.99</span> <span class="price-old">KSh 1,599.99</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-content">
+        <div class="newsletter-text">
+          <p class="newsletter-badge">&#128276; NEVER MISS A DEAL</p>
+          <h2>Subscribe for Exclusive Offers</h2>
+          <p>Be the first to know about new arrivals, flash sales, and members-only discounts.</p>
+        </div>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email" class="newsletter-input">
+          <button class="btn-subscribe">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4>NEED HELP?</h4>
+          <ul>
+            <li><a href="#">Chat</a></li>
+            <li><a href="#">Help Center</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>USEFUL LINKS</h4>
+          <ul>
+            <li><a href="#">Track Order</a></li>
+            <li><a href="#">Returns</a></li>
+            <li><a href="#">Warranty</a></li>
+            <li><a href="#">Furniture Care</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>ABOUT MORARA</h4>
+          <ul>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Terms of Service</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>DELIVERY ZONES</h4>
+          <div class="delivery-zones">
+            <ul>
+              <li><a href="#">Nairobi</a></li>
+              <li><a href="#">Kisumu</a></li>
+              <li><a href="#">Eldoret</a></li>
+              <li><a href="#">Malindi</a></li>
+            </ul>
+            <ul>
+              <li><a href="#">Mombasa</a></li>
+              <li><a href="#">Nakuru</a></li>
+              <li><a href="#">Thika</a></li>
+              <li><a href="#">Naivasha</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+          <a href="#" aria-label="Instagram"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="#" aria-label="YouTube"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z"/><polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="white"/></svg></a>
+        </div>
+        <div class="payment-methods">
+          <span class="payment-badge mpesa">M-PESA</span>
+          <span class="payment-badge visa">Visa</span>
+          <span class="payment-badge mastercard">
+            <svg width="24" height="16" viewBox="0 0 24 16"><circle cx="9" cy="8" r="7" fill="#EB001B" opacity="0.8"/><circle cx="15" cy="8" r="7" fill="#F79E1B" opacity="0.8"/></svg>
+          </span>
+          <span class="payment-badge morara-pay">MORARA PAY</span>
+        </div>
+      </div>
+      <div class="footer-brands">
+        <span>ASHLEY FURNITURE</span>
+        <span>IKEA STYLE</span>
+        <span>HERMAN MILLER</span>
+        <span>STEELCASE</span>
+        <span>WEST ELM INSPIRED</span>
+        <span>MORARA EXCLUSIVE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- WhatsApp Button -->
+  <a href="https://wa.me/254700000000" class="whatsapp-btn" target="_blank" aria-label="Chat on WhatsApp">
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
